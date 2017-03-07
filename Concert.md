@@ -1,6 +1,7 @@
 ```
 GET /concert
-
+```
+```
 *HTTP 200 OK*
 [
   {
@@ -37,7 +38,6 @@ GET /concert
 
 ```
 POST /concert
-
 {
     'name' : 'En vivo Huracan',
     'description': 'Los Redondos en vivo, estadio Huracan 1994',
