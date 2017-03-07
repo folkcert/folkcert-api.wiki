@@ -36,6 +36,8 @@ GET /concert
 ]
 ```
 
+***
+
 ```
 POST /concert
 {
