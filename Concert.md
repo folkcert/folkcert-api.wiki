@@ -1,6 +1,3 @@
-## Concerts
-### `/concert`
-
 ```
 GET /concert
 ```
