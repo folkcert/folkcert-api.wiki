@@ -41,24 +41,22 @@ GET /concert
 ```
 POST /concert
 {
-    'name' : 'En vivo Huracan',
-    'description': 'Los Redondos en vivo, estadio Huracan 1994',
-    'location': 'Estadio Tomas Duco',
-    'date': '1994-12-17',
-    'artist': {
-        'id: 1,
+    "name": "En Vivo Lanus 1992",
+    "description": "Los Redondos en vivo, estadio Lanus 1992",
+    "location": "Microestadio Lanus",
+    "date": "1992-01-01",
+    "artist": {
+        "id": 1
     },
-    'genre': {
-        'id': 1,
+    "genre": {
+        "id": 1
     },
-    'links': [
-        {
-            'linkCode' 'Misjc2JMKKY',
-            'type': {
-                'id': 1,
-            }
+    "links": [{
+        "linkCode": "cfBsf2bTRX8",
+        "type": {
+            "id": 1
         }
-    ]
+    }]
 }
 ```
 ```
