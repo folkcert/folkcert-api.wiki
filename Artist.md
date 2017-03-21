@@ -15,7 +15,7 @@ GET /artist
         "name": "Soda Stereo",
         "picture": "H73dixrn76r.png",
         "relatedNames": "cerati"
-    },
+    }
 ]
 ```
 
@@ -27,12 +27,27 @@ POST /artist
     "name": "Sumo",
     "picture": "j5opdisd8w.png",
     "relatedNames": "luca prodan divididos pelotas"
-},
+}
 ```
 ```
 *HTTP 200 OK*
 {
-    "id": 3
+    "id": 3,
+    "name": "Sumo",
+    "picture": "j5opdisd8w.png",
+    "relatedNames": "luca prodan divididos pelotas"
+}
+```
+
+***
+
+```
+DELETE /artist/3
+```
+```
+*HTTP 200 OK*
+{
+    "id": null
     "name": "Sumo",
     "picture": "j5opdisd8w.png",
     "relatedNames": "luca prodan divididos pelotas"
