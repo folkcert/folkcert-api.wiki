@@ -16,9 +16,10 @@ GET /search
                     "location": "Estadio Racing Club",
                     "date": "1998-12-19",
                     "artist": {
-                        "id: 1,
+                        "id": 1,
                         "name": "Patricio Rey y sus Redonditos de Ricota",
-                        "picture": "yogz789ern76r.png"
+                        "picture": "yogz789ern76r.png",
+                        "relatedNames": "redondos indio"
                     },
                      "genre": {
                         "id": 1,
@@ -47,7 +48,7 @@ GET /search
                     "location": "Estadio Tomas Duco",
                     "date": "1994-12-17",
                     "artist": {
-                        "id: 1,
+                        "id": 1,
                     },
                     "genre": {
                         "id": 1,
@@ -70,7 +71,8 @@ GET /search
             {
                 "id: 1,
                 "name": "Patricio Rey y sus Redonditos de Ricota",
-                "picture": "yogz789ern76r.png"
+                "picture": "yogz789ern76r.png",
+                "relatedNames": "redondos indio"
             }
         ]
     }
