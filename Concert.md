@@ -100,7 +100,6 @@ GET /concert
 ***
 
 ```
-```
 GET /concert?filters[artist]=1
 ```
 ```
